@@ -20,34 +20,34 @@ We draw inspiration from units including:
 
 ## 🧭 Main Sections
 
-### 🔹 [Units](/units)
+### 🔹 [Units](uksfo/units)
 Details on operational detachments.
 
-### 🔹 [OrBAT](/orbat)
+### 🔹 [OrBAT](uksfo/orbat)
 Details on Fireteam compositions and specialist roles.
 
-### 🔹 [Operations Archive](/operations)
+### 🔹 [Operations Archive](uksfo/operations)
 Mission briefings, past campaigns, debriefs, and lessons learned.
 
-### 🔹 [Standard Operating Procedures (SOPs)](/sops)
+### 🔹 [Standard Operating Procedures (SOPs)](uksfo/sops)
 From CQB to radios to CASEVAC – essential doctrine for all members.
 
-### 🔹 [Equipment & Loadouts](/equipment)
+### 🔹 [Equipment & Loadouts](uksfo/equipment)
 Kit reference for primary, secondary, uniform, and role-based gear.
 
-### 🔹 [Training Centre](/training)
+### 🔹 [Training Centre](uksfo/training)
 Course materials, qualification criteria, and progression paths.
 
-### 🔹 [Comms & Signals](/comms)
+### 🔹 [Comms & Signals](uksfo/comms)
 Callsign structure, radio discipline, net usage, and JTAC/FAC protocols.
 
-### 🔹 [Ranks & Insignia](/ranks)
+### 🔹 [Ranks & Insignia](uksfo/ranks)
 Custom rank structure, promotion policy, and recognition system.
 
-### 🔹 [Mods & Technical Tools](/mods)
+### 🔹 [Mods & Technical Tools](uksfo/mods)
 Required mods, installation guides, TacTab, and Reforger tools.
 
-### 🔹 [FAQ](/faq)
+### 🔹 [FAQ](uksfo/faq)
 New joiner info, common queries, and expectations.
 
 ---

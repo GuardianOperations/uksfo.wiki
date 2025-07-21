@@ -1,9 +1,7 @@
 # 🇬🇧 UKSF(O) - United Kingdom Special Forces (Online)
 
 **Welcome to the official UKSF(O) Knowledge Base.**  
-This site serves as the central reference point for all standard operating procedures (SOPs), unit structure, training documentation, and operational guidance for members of the United Kingdom Special Forces (Online) community.
-
-> _"Per Ardua — Through Adversity."_  
+This site serves as the central reference point for all standard operating procedures (SOPs), unit structure, training documentation, and operational guidance for members of the United Kingdom Special Forces (Online) community. 
 
 ---
 

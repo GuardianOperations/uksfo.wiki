@@ -1,0 +1,82 @@
+# 🇬🇧 UKSF(O) - United Kingdom Special Forces (Online)
+
+**Welcome to the official UKSF(O) Knowledge Base.**  
+This site serves as the central reference point for all standard operating procedures (SOPs), unit structure, training documentation, and operational guidance for members of the United Kingdom Special Forces (Online) community.
+
+> _"Per Ardua — Through Adversity."_  
+
+---
+
+## 🎯 About UKSF(O)
+
+UKSF(O) is a tactical simulation group inspired by the real-world United Kingdom Special Forces, adapted for online gaming environments such as **Arma Reforger**, **ARMA 3**, and **other modern tactical sims**. Our goal is to combine immersion, realism, and community in a disciplined yet engaging setting.
+
+We draw inspiration from units including:
+- 22 SAS (Special Air Service)
+- SBS (Special Boat Service)
+- SRR (Special Reconnaissance Regiment)
+- SFSG (Special Forces Support Group)
+- UK Joint Forces Aviation Wing
+- JTAC/FAC teams
+
+---
+
+## 🧭 Main Sections
+
+### 🔹 [Units & Roles](/units)
+Details on operational detachments, fireteam composition, and specialist roles.
+
+### 🔹 [Operations Archive](/operations)
+Mission briefings, past campaigns, debriefs, and lessons learned.
+
+### 🔹 [Standard Operating Procedures (SOPs)](/sops)
+From CQB to radios to CASEVAC – essential doctrine for all members.
+
+### 🔹 [Equipment & Loadouts](/equipment)
+Kit reference for primary, secondary, uniform, and role-based gear.
+
+### 🔹 [Training Centre](/training)
+Course materials, qualification criteria, and progression paths.
+
+### 🔹 [Comms & Signals](/comms)
+Callsign structure, radio discipline, net usage, and JTAC/FAC protocols.
+
+### 🔹 [Ranks & Insignia](/ranks)
+Custom rank structure, promotion policy, and recognition system.
+
+### 🔹 [Mods & Technical Tools](/mods)
+Required mods, installation guides, TacTab, and Reforger tools.
+
+### 🔹 [FAQ](/faq)
+New joiner info, common queries, and expectations.
+
+---
+
+## 🛡️ Our Values
+
+| Core Principle | Description |
+|----------------|-------------|
+| **Discipline** | Operate like professionals. Show up prepared. |
+| **Respect** | Treat all members and civilians with courtesy. |
+| **Adaptability** | Train hard, fight smart. React to the unknown. |
+| **Immersion** | We simulate, not play pretend. Think like operators. |
+| **Community** | You’re never just a number. Everyone counts. |
+
+---
+
+## 📡 Connect With Us
+
+- [Join Our Discord](https://discord.gg/yourlinkhere)  
+- [GitHub Repository](https://github.com/uksfonline)  
+- [Live Server Status](https://status.uksf.online)   
+
+---
+
+## 📝 Contribution
+
+All members are encouraged to help maintain and expand this wiki.  
+If you have SOP updates, new tactics, or ideas — [submit a pull request](https://github.com/uksfonline/wiki) or contact your detachment commander.
+
+---
+
+© UKSF(O) 2025 — This site is for simulation use only and is not affiliated with the UK Ministry of Defence.  

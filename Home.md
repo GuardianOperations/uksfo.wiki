@@ -12,19 +12,19 @@ This site serves as the central reference point for all standard operating proce
 UKSF(O) is a tactical simulation group inspired by the real-world United Kingdom Special Forces, adapted for online gaming environments such as **Arma Reforger**, **ARMA 3**, and **other modern tactical sims**. Our goal is to combine immersion, realism, and community in a disciplined yet engaging setting.
 
 We draw inspiration from units including:
-- 22 SAS (Special Air Service)
-- SBS (Special Boat Service)
-- SRR (Special Reconnaissance Regiment)
-- SFSG (Special Forces Support Group)
-- UK Joint Forces Aviation Wing
-- JTAC/FAC teams
+- 24 Troop, 22 Special Air Service Regiment - SAS
+- Special Forces Support Group - SFSG
+- UK Joint Special Forces Aviation Wing - UK JSFAW
 
 ---
 
 ## 🧭 Main Sections
 
-### 🔹 [Units & Roles](/units)
-Details on operational detachments, fireteam composition, and specialist roles.
+### 🔹 [Units](/units)
+Details on operational detachments.
+
+### 🔹 [OrBAT](/orbat)
+Details on Fireteam compositions and specialist roles.
 
 ### 🔹 [Operations Archive](/operations)
 Mission briefings, past campaigns, debriefs, and lessons learned.
